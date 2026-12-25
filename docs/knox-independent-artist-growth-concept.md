@@ -506,3 +506,9 @@ What is the smallest proof you can ship?
 - Black Pegasus — creator/reaction ecosystem
 
 **Important:** This document is an independent concept and is not affiliated with or endorsed by The Futur, Knox Hill, Ren, Black Pegasus, Goluremi, Bandcamp, or any referenced creator/entity.
+
+---
+
+## 25 December 2026 — dated continuation
+
+The proposed September campaign is historical and NORJAK remains archived. See the [independent creator growth review](../growth-review.html) for the new public platform baseline, existing direct pathways and a proposed 90-day controlled evaluation. This is a source-linked continuation, not a reopening of the campaign or evidence of artist acceptance. All prior rights and participation holds remain in effect.
