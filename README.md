@@ -22,3 +22,7 @@ This project does not claim affiliation with, approval by, or endorsement from K
 Repository history has not been rewritten or deleted. Historical materials may remain in earlier commits for provenance.
 
 Live archive: https://ibloud.github.io/knox-hill-site/
+
+## December 25, 2026 — independent growth review
+
+A separate [noindex research and proposal page](growth-review.html) records the dated public Knox Hill/Scru Face Jean channel comparison and a possible ninety-day controlled pilot, using the existing Charlie J analysis-to-referral approach. It does not revive NORJAK or represent either artist. No accounts, media embeds, inquiry form, active promotion or external partnership are added. The original archive remains unchanged in content and presentation; both pages load one stylesheet, `assets/norjak.css`.
