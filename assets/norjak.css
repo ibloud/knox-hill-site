@@ -54,3 +54,9 @@
 .growth-review .evidence-card figcaption { padding:1rem; }
 .growth-review .evidence-card h3 { margin-top:0; }
 .growth-review .evidence-card .action { margin:.25rem 0 .5rem; overflow-wrap:anywhere; }
+
+/* Discovery room: native, keyboard-operable doors with visible focus. */
+.growth-review #creator-discovery summary { cursor:pointer; min-height:48px; padding:.5rem 0; color:#ff9a9a; }
+.growth-review #creator-discovery summary:focus-visible { outline:3px solid #fff; outline-offset:4px; }
+.growth-review #creator-discovery details[open] summary { color:var(--text); border-bottom:1px solid var(--line); }
+.growth-review #creator-discovery details p { overflow-wrap:anywhere; }
